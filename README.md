@@ -1,3 +1,3 @@
 # demo
-This is my first Git Repository
-Author -Axharul Islam
+This is my first Git Repository.
+Author -Azharul Islam
